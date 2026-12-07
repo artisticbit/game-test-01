@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070b1f"/><stop offset="0.6" stop-color="#1b1f4b"/><stop offset="1" stop-color="#3b2a63"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#fff6d6" stop-opacity="0.45"/><stop offset="1" stop-color="#fff6d6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="480" height="720" fill="url(#sky)"/>
+  <circle cx="400" cy="480" r="110" fill="url(#glow)"/>
+  <circle cx="400" cy="480" r="42" fill="#fff3c4"/>
+  <circle cx="386" cy="470" r="7" fill="#e9d9a0"/><circle cx="412" cy="496" r="10" fill="#e9d9a0"/><circle cx="415" cy="462" r="4" fill="#e9d9a0"/>
+  <path d="M0 560 L60 500 L120 545 L190 470 L260 540 L320 490 L400 550 L480 500 V720 H0 Z" fill="#241c45"/>
+  <path d="M0 615 Q80 575 160 605 T320 600 T480 595 V720 H0 Z" fill="#1a1433"/>
+  <rect y="686" width="480" height="34" fill="#2f6b3a"/>
+  <rect y="686" width="480" height="6" fill="#4caf50"/>
+</svg>
