@@ -3,6 +3,9 @@
 [Phaser 3](https://phaser.io) 웹 게임 엔진으로 만든 간단한 브라우저 게임입니다.
 빌드 과정 없이 정적 파일만으로 동작하므로 GitHub Pages에 그대로 올리면 됩니다.
 
+> 🏰 **Tower Keeper** (탑 수호 디펜스): [tower/](tower/) 폴더 — 배포 후 `https://<사용자명>.github.io/<저장소명>/tower/`
+> 적이 탑 꼭대기에서 층마다 내려오고, 층마다 영웅 1명을 배치해 막는 디펜스. 아트: Kenney "Tiny Dungeon" (CC0)
+
 ## 조작
 - ← → 방향키, 또는 마우스/터치로 바구니 이동
 
